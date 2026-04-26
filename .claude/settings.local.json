@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(wails init *)",
+      "Bash(npm install *)",
+      "Bash(npx tsc *)",
+      "Bash(export GONOSUMCHECK=*)",
+      "Bash(export GONOSUMDB=*)",
+      "Bash(go build *)",
+      "Bash(npm run *)",
+      "Bash(go version *)",
+      "Bash(go env *)"
+    ]
+  }
+}

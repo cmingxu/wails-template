@@ -1,0 +1,17 @@
+# Binary
+wails-template
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Go
+go.sum
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
